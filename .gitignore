@@ -1,0 +1,26 @@
+# .NET build output
+bin/
+obj/
+*.user
+.vs/
+
+# Local SQLite databases — created on first run, never committed
+*.db
+*.db-shm
+*.db-wal
+
+# Node
+node_modules/
+dist/
+
+# Secrets and local environment overrides
+.env
+.env.local
+.env.*.local
+
+# Editors / OS
+.vscode/
+.idea/
+.claude/settings.local.json
+.DS_Store
+Thumbs.db
